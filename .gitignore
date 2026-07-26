@@ -1,0 +1,17 @@
+.DS_Store
+._*
+**/.DS_Store
+**/._*
+
+**/[Bb]ackup*/
+**/*[Bb]ackup*
+**/*.bak
+**/*.backup
+**/*.log
+**/*~
+
+EFI/OC/oldConfig.plist
+EFI/OC/config-private.plist
+**/config-private.plist
+**/SMBIOS-private*
+**/opencore-*.txt
